@@ -8,7 +8,7 @@
 // dynamic: pode armazenar qualquer tipo, mas perde a verificação de tipo
 // const: constante, valor fixo imutável
 
-void main() {
+void main(){
   int quantidade = 100; // int
 
   double altura = 1.75; // double
