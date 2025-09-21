@@ -26,4 +26,7 @@ void main(){
 
   const double pi = 3.14159; // constante, não pode ser alterada
   // pi = 3.14; // isso causará um erro
+
+  List<int> numeros = [1, 2, 3, 4, 5]; // lista de inteiros
+  
 }

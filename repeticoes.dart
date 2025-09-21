@@ -21,4 +21,9 @@ void main(){
     k+=2;
   }while(k <= 10);
 
+
+  List<int> numeros = [10, 20, 30, 40, 50];
+  print("Repetição com FOR-IN:");
+  for(int numero in numeros)
+    print("Número: $numero"); 
 }
