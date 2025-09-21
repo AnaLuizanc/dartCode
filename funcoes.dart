@@ -13,13 +13,14 @@ void exibeDados2(String nome, int idade, DateTime dataNascimento, {double? altur
         "\nAltura atual: $alturaAtual1");
 }
 
+// função que calcula IMC
 double calculaImc(double peso, double altura){
   return peso / (altura * altura);
 }
 
 // função com parâmetro tipo função
-void seusDados(double peso, double altura, Function calculaImc){
-  double imc = calculaImc(peso, altura);
+void seusDados(double peso, double altura, double Function(double, double) calculateImcFn){
+  double imc = calculateImcFn(peso, altura);
   print("Seu IMC é: $imc");
 }
 
@@ -33,4 +34,10 @@ void main(){
 
   print("\nFunção com Parâmetro Tipo Função:");
   seusDados(70, 1.72, calculaImc);
+
+  print("\nFunção Anônima:");
+  seusDados(70, 1.72, (double peso, double altura) {
+    print("Calculando IMC (errado) com função anônima...");
+    return peso / (altura * altura) * 2;
+  });
 }
