@@ -6,6 +6,7 @@
 // bool: valores booleanos (true ou false)
 // var: infere o tipo automaticamente
 // dynamic: pode armazenar qualquer tipo, mas perde a verificação de tipo
+// const: constante, valor fixo imutável
 
 void main() {
   int quantidade = 100; // int
@@ -22,4 +23,7 @@ void main() {
 
   dynamic cidade = "São Paulo"; // pode mudar de tipo
   cidade = 12345; // agora é um int
+
+  const double pi = 3.14159; // constante, não pode ser alterada
+  // pi = 3.14; // isso causará um erro
 }
